@@ -79,13 +79,3 @@
  - Add CLI flags to `components.py` to toggle between training and watching the best genome.
  - Add a `requirements.txt` and a small test harness for the core game logic.
 
- ## License
-
- This repository is provided as-is. Add a license file (e.g., `LICENSE` with MIT) if you want to open-source under an explicit license.
-
- ---
-
- If you want, I can also:
- - create a `requirements.txt` for you,
- - fix `main.py` so it runs as a playable demo, or
- - commit and push this README to your GitHub repo for you (tell me whether you use SSH or HTTPS/PAT for pushing).
